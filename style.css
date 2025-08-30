@@ -1,0 +1,265 @@
+/* General Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: 'Poppins', sans-serif;
+
+}
+
+body {
+
+  background: #f9f9f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+/* Navbar */
+
+header {
+
+  background: #222;
+
+  color: #fff;
+
+  padding: 15px 0;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+}
+
+header nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  width: 90%;
+
+  margin: auto;
+
+}
+
+header nav ul {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+header nav ul li a {
+
+  text-decoration: none;
+
+  color: #fff;
+
+  transition: color 0.3s;
+
+}
+
+header nav ul li a:hover {
+
+  color: #ff9800;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  text-align: center;
+
+  padding: 60px 20px;
+
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+
+  color: white;
+
+}
+
+.hero img {
+
+  width: 150px;
+
+  height: 150px;
+
+  border-radius: 50%;
+
+  margin-bottom: 15px;
+
+  border: 4px solid #fff;
+
+}
+
+.hero h2 span {
+
+  color: #fff176;
+
+}
+
+.btn {
+
+  display: inline-block;
+
+  background: #fff;
+
+  color: #ff5722;
+
+  padding: 10px 20px;
+
+  margin-top: 15px;
+
+  border-radius: 5px;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+
+}
+
+.btn:hover {
+
+  background: #ffeb3b;
+
+  color: #000;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 50px 20px;
+
+  max-width: 900px;
+
+  margin: auto;
+
+}
+
+h2 {
+
+  text-align: center;
+
+  margin-bottom: 20px;
+
+  color: #ff5722;
+
+}
+
+/* Cards */
+
+.card {
+
+  background: #fff;
+
+  padding: 20px;
+
+  margin: 15px 0;
+
+  border-radius: 10px;
+
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+  transition: transform 0.3s;
+
+}
+
+.card:hover {
+
+  transform: translateY(-5px);
+
+}
+
+/* Skills List */
+
+.skills-list {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  justify-content: center;
+
+}
+
+.skills-list li {
+
+  background: #ff9800;
+
+  color: white;
+
+  padding: 10px 15px;
+
+  border-radius: 20px;
+
+  list-style: none;
+
+  font-weight: bold;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #222;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 15px 0;
+
+  margin-top: 20px;
+
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+  header nav ul {
+
+    flex-direction: column;
+
+    background: #333;
+
+    position: absolute;
+
+    top: 60px;
+
+    right: -200px;
+
+    width: 200px;
+
+    transition: right 0.3s ease;
+
+  }
+
+  header nav ul.active {
+
+    right: 0;
+
+  }
+
+}
